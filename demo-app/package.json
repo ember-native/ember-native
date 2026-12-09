@@ -86,7 +86,7 @@
     "eslint": "^9.27.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-ember": "^13.5.0",
-    "eslint-plugin-n": "^17.23.1",
+    "eslint-plugin-n": "^18.6.0",
     "eslint-plugin-qunit": "^8.2.5",
     "generator-function": "^2.0.1",
     "globals": "^17.12.0",
