@@ -66,7 +66,7 @@
     "@nativescript/android": "^9.0.5",
     "@nativescript/core": "^9.0.20",
     "@nativescript/types": "^9.0.0",
-    "@nativescript/vite": "^2.0.3",
+    "@nativescript/vite": "^8.0.24",
     "@types/qunit": "2.19.13",
     "@warp-drive-mirror/legacy": "^5.8.1",
     "babel-import-util": "^3.0.0",
