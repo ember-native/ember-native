@@ -60,6 +60,9 @@ export default defineConfig(({ mode }) =>
           // doesn't fail resolving them.
           external: ['bufferutil', 'utf-8-validate'],
         },
+        rolldownOptions: {
+          external: ['bufferutil', 'utf-8-validate'],
+        },
       },
     },
   }),

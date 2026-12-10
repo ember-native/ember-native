@@ -67,6 +67,7 @@
     "@nativescript/core": "^9.0.20",
     "@nativescript/types": "^9.0.0",
     "@nativescript/vite": "^8.0.24",
+    "@types/node": "^26.2.0",
     "@types/qunit": "2.19.13",
     "@warp-drive-mirror/legacy": "^5.8.1",
     "babel-import-util": "^3.0.0",
@@ -109,7 +110,7 @@
     "typescript-eslint": "^8.38.0",
     "url": "^0.11.4",
     "util": "^0.12.5",
-    "vite": "^7.3.2"
+    "vite": "^8.0.0"
   },
   "exports": {
     "./tests/*": "./tests/*",
@@ -119,30 +120,6 @@
     "fs": false,
     "path": false,
     "os": false
-  },
-  "pnpm": {
-    "ignoredBuiltDependencies": [
-      "core-js",
-      "@nativescript/core",
-      "chromedriver",
-      "@parcel/watcher",
-      "core-js-pure",
-      "nativescript",
-      "core-js",
-      "@nativescript/core",
-      "chromedriver",
-      "@parcel/watcher",
-      "core-js-pure",
-      "nativescript"
-    ],
-    "onlyBuiltDependencies": [
-      "core-js",
-      "@nativescript/core",
-      "chromedriver",
-      "@parcel/watcher",
-      "core-js-pure",
-      "nativescript"
-    ]
   },
   "ember": {
     "edition": "octane"
