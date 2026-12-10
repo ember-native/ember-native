@@ -1,0 +1,1 @@
+let t,e,r,i=()=>{throw new Error("Attempted to use test utilities, but `ember-testing` was not included")};function s(i){let{Test:s}=i;t=s.registerWaiter,e=s.unregisterWaiter,r=i}t=i,e=i;export{r as _impl,s as registerTestImplementation,t as registerWaiter,e as unregisterWaiter};

@@ -1,0 +1,1 @@
+let t;const e=(...e)=>{if(!t)throw new Error("Attempted to call `compileTemplate` without first loading the runtime template compiler.");return t.compile(...e)};let o;function l(e){t=e}export{t as __emberTemplateCompiler,l as __registerTemplateCompiler,e as compileTemplate,o as precompileTemplate};
