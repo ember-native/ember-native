@@ -28,8 +28,7 @@ module.exports = {
       '@babel/plugin-transform-runtime',
       {
         absoluteRuntime: __dirname,
-        useESModules: true,
-        regenerator: false,
+        version: require('@babel/runtime/package.json').version,
       },
     ],
     ...babelCompatSupport(),
