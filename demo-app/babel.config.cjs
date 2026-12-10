@@ -31,7 +31,6 @@ module.exports = {
     [
       'babel-plugin-ember-template-compilation',
       {
-        compilerPath: 'ember-source/dist/ember-template-compiler.js',
         targetFormat: 'wire',
         enableLegacyModules: [],
         transforms: [hmrPlugin.hotAstProcessor.transform],

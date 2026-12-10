@@ -1,7 +1,6 @@
 import { DOMDomainDebugger } from '@nativescript/core/debugger/webinspector-dom';
 import * as inspectorCommands from '@nativescript/core/debugger/InspectorBackendCommands';
 import { RSVP } from '@ember/-internals/runtime';
-import Ember from 'ember';
 import * as tracking from '@glimmer/tracking';
 import * as runtime from '@glimmer/runtime';
 import * as validator from '@glimmer/validator';
@@ -16,7 +15,6 @@ export function setupInspectorSupport(config: any) {
   window.define('@ember/runloop', () => runloop);
 
   window.define('rsvp', () => RSVP);
-  window.define('ember', () => ({ default: Ember }));
   window.define('doc-app/config/environment', () => ({
     default: config,
   }));

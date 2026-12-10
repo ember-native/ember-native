@@ -1,4 +1,4 @@
-import 'ember-source/types/stable';
+import 'ember-source/types';
 
 declare module '@ember/service' {
   // export interface Registry {

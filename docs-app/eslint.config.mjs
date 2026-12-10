@@ -94,7 +94,7 @@ export default ts.config(
   },
   // Disable specific TypeScript rules for problematic files
   {
-    files: ['app/setup-inspector-support.ts', 'tests/application/pages-test.ts', 'tests/test-helper.ts'],
+    files: ['tests/application/pages-test.ts', 'tests/test-helper.ts'],
     rules: {
       '@typescript-eslint/no-unsafe-member-access': 'off',
       '@typescript-eslint/no-unsafe-call': 'off',

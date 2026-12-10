@@ -1,5 +1,6 @@
 import EmberApplication from '@ember/application';
 import ApplicationInstance from '@ember/application/instance';
+import setupInspector from '@embroider/legacy-inspector-support/ember-source-4.12';
 
 /**
  * Base class for an ember-native app's `App` (in `app/app.js`). Every
@@ -11,6 +12,15 @@ import ApplicationInstance from '@ember/application/instance';
  * modulePrefix, Resolver, ...).
  */
 export class NativeApplication extends EmberApplication {
+  /**
+   * Registers the app in `globalThis.emberInspectorApps`, which is how Ember
+   * Inspector finds Ember's internal modules since Ember 7 dropped the `ember`
+   * barrel module (the same mechanism Ember's own app blueprint uses).
+   * Dev-only, like the rest of the inspector wiring in
+   * `maybe-setup-inspector-support.ts`.
+   */
+  inspector = import.meta.env.DEV ? setupInspector(this) : undefined;
+
   buildInstance() {
     const instance = super.buildInstance();
     instance.setupRegistry = (options: any) => {
