@@ -218,6 +218,28 @@ if (typeof globalThis.EventTarget === 'undefined') {
   globalThis.EventTarget = EventTarget as any;
 }
 
+// Polyfill Event, e.g. for `@embroider/legacy-inspector-support`, which
+// dispatches `new Event('Ember')` whenever a global `dispatchEvent` exists
+// (and `setup()` below installs one on `globalThis`)
+if (typeof globalThis.Event === 'undefined') {
+  class Event {
+    readonly type: string;
+    defaultPrevented = false;
+
+    constructor(type: string) {
+      this.type = type;
+    }
+
+    preventDefault() {
+      this.defaultPrevented = true;
+    }
+
+    stopPropagation() {}
+  }
+
+  globalThis.Event = Event as any;
+}
+
 // Polyfill AbortController for WarpDrive requests
 if (typeof globalThis.AbortController === 'undefined') {
   class AbortController {

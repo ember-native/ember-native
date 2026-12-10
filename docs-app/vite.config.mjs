@@ -21,6 +21,16 @@ export default defineConfig((/* { mode } */) => {
     resolve: {
       extensions,
       dedupe: ["ember-primitives"],
+      alias: [
+        // ember-repl 7 (pulled in by kolay 4) still imports the template
+        // compiler from its pre-Ember-7 location. Its 8.x line fixes this but
+        // ships no addon main, which the classic ember-cli compat prebuild
+        // requires, so point the old path at Ember 7's instead.
+        {
+          find: /^ember-source\/dist\/ember-template-compiler(\.js)?$/,
+          replacement: "ember-source/ember-template-compiler/index.js",
+        },
+      ],
     },
     plugins: [
       classicEmberSupport(),
