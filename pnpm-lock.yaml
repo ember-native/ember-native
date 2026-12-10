@@ -142,7 +142,7 @@ importers:
         version: 4.6.5(@glint/template@1.7.7)
       '@embroider/vite':
         specifier: ^1.5.0
-        version: 1.7.2(fcc327184530ccfb9cda69826ec7744b)
+        version: 1.7.2(ef937022daa4a0efa09f27a6cc19c3ad)
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@9.39.4(jiti@2.6.1))
@@ -166,7 +166,10 @@ importers:
         version: 9.0.0
       '@nativescript/vite':
         specifier: ^8.0.24
-        version: 8.0.24(3b0d13a970079186bd8514594215dc0e)
+        version: 8.0.24(f52b8c99355a9984d5ce6e16e23cac25)
+      '@types/node':
+        specifier: ^26.2.0
+        version: 26.2.0
       '@types/qunit':
         specifier: 2.19.13
         version: 2.19.13
@@ -294,8 +297,8 @@ importers:
         specifier: ^0.12.5
         version: 0.12.5
       vite:
-        specifier: ^7.3.2
-        version: 7.3.2(ce9fe7acdc55c5e5053f7eecb9b4478c)
+        specifier: ^8.0.0
+        version: 8.4.2(2e4c391fa8441f2a059e1e7509779d3f)
 
   docs-app:
     dependencies:
@@ -12599,11 +12602,6 @@ packages:
     engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
     hasBin: true
 
-  nanoid@3.3.16:
-    resolution: {integrity: sha512-bzlKTyNJ7+LdGIIwy8ijFpIqEQIvafahV7eYykJ8Cvh42EdJeODoJ6gUJXpQJvej1BddH8OqTXZNE/KfbWAu8Q==}
-    engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
-    hasBin: true
-
   nanoid@3.3.20:
     resolution: {integrity: sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==}
     engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
@@ -13783,10 +13781,6 @@ packages:
 
   postcss@8.5.16:
     resolution: {integrity: sha512-vuwillviilfKZsg0VGj5R/YwwcHx4SLsIOI/7K6mQkWx+l5cUHTjj5g0AasTBcyXsbfTgrwsUNmVUb5xVwyPwg==}
-    engines: {node: ^10 || ^12 || >=14}
-
-  postcss@8.5.22:
-    resolution: {integrity: sha512-KBDEIpLrvpv16pp3K0Fw+UCoZfopFjjgeB+0tA/aaThfEE74kKDLrgg603YvOWJyg3+WYtyq3xYsQWsIyZlPqQ==}
     engines: {node: ^10 || ^12 || >=14}
 
   postcss@8.5.34:
@@ -17106,7 +17100,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
     optional: true
 
-  '@analogjs/vite-plugin-angular@2.6.3(24cd552fee2aad74c74d13219de6545f)':
+  '@analogjs/vite-plugin-angular@2.6.3(00db0b0993eaeb08a180ab2ee2c277b0)':
     dependencies:
       magic-string: 0.30.21
       obug: 2.1.4
@@ -17116,7 +17110,7 @@ snapshots:
     optionalDependencies:
       '@angular-devkit/build-angular': 21.2.19(9cb9d0369d9dbbe443423cf62a825496)
       '@angular/build': 21.2.19(bc850366fd6210a0cdecf2157c7d0311)
-      vite: 7.3.2(ce9fe7acdc55c5e5053f7eecb9b4478c)
+      vite: 8.4.2(2e4c391fa8441f2a059e1e7509779d3f)
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
@@ -21412,7 +21406,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@embroider/vite@1.7.2(fcc327184530ccfb9cda69826ec7744b)':
+  '@embroider/vite@1.7.2(ef937022daa4a0efa09f27a6cc19c3ad)':
     dependencies:
       '@babel/core': 7.29.0
       '@embroider/core': 4.6.5(@glint/template@1.7.7)
@@ -21430,7 +21424,7 @@ snapshots:
       send: 0.18.0
       source-map-url: 0.4.1
       terser: 5.46.1
-      vite: 7.3.2(ce9fe7acdc55c5e5053f7eecb9b4478c)
+      vite: 8.4.2(2e4c391fa8441f2a059e1e7509779d3f)
     transitivePeerDependencies:
       - '@glint/template'
       - bufferutil
@@ -22975,7 +22969,7 @@ snapshots:
       '@nativescript/types-android': 9.0.0
       '@nativescript/types-ios': 9.0.0
 
-  '@nativescript/vite@8.0.24(3b0d13a970079186bd8514594215dc0e)':
+  '@nativescript/vite@8.0.24(f52b8c99355a9984d5ce6e16e23cac25)':
     dependencies:
       '@babel/core': 7.29.7
       '@babel/generator': 7.29.8
@@ -22996,14 +22990,14 @@ snapshots:
       vite-plugin-static-copy: 4.1.1(8fdb78780a5126fa102e8dbb5d4c82ef)
       ws: 8.21.3
     optionalDependencies:
-      '@analogjs/vite-plugin-angular': 2.6.3(24cd552fee2aad74c74d13219de6545f)
+      '@analogjs/vite-plugin-angular': 2.6.3(00db0b0993eaeb08a180ab2ee2c277b0)
       '@angular/build': 21.2.19(bc850366fd6210a0cdecf2157c7d0311)
-      '@vitejs/plugin-vue': 6.0.8(53d98c4c0002541bfe1f5438441709b7)
-      '@vitejs/plugin-vue-jsx': 5.1.6(53d98c4c0002541bfe1f5438441709b7)
+      '@vitejs/plugin-vue': 6.0.8(ca4ad34e2dcd4a031aed3ba186624c8e)
+      '@vitejs/plugin-vue-jsx': 5.1.6(ca4ad34e2dcd4a031aed3ba186624c8e)
       '@vue/compiler-sfc': 3.5.40
       react-reconciler: 0.32.0(react@19.2.8)
       typescript: 5.9.3
-      vite-plugin-solid: 2.11.13(3403acae90720548af08b0b256a37672)
+      vite-plugin-solid: 2.11.13(630af5fae30fd406280227254ddbe5e2)
       vue-tsc: 3.3.8(typescript@5.9.3)
     transitivePeerDependencies:
       - '@types/node'
@@ -25412,23 +25406,23 @@ snapshots:
       vite: 7.3.6(8e0860c7a41c3786194127a4a3177592)
     optional: true
 
-  '@vitejs/plugin-vue-jsx@5.1.6(53d98c4c0002541bfe1f5438441709b7)':
+  '@vitejs/plugin-vue-jsx@5.1.6(ca4ad34e2dcd4a031aed3ba186624c8e)':
     dependencies:
       '@babel/core': 7.29.7
       '@babel/plugin-syntax-typescript': 7.29.7(@babel/core@7.29.7)
       '@babel/plugin-transform-typescript': 7.29.7(@babel/core@7.29.7)
       '@rolldown/pluginutils': 1.0.1
       '@vue/babel-plugin-jsx': 2.0.1(@babel/core@7.29.7)
-      vite: 7.3.2(ce9fe7acdc55c5e5053f7eecb9b4478c)
+      vite: 8.4.2(2e4c391fa8441f2a059e1e7509779d3f)
       vue: 3.5.40(typescript@5.9.3)
     transitivePeerDependencies:
       - supports-color
     optional: true
 
-  '@vitejs/plugin-vue@6.0.8(53d98c4c0002541bfe1f5438441709b7)':
+  '@vitejs/plugin-vue@6.0.8(ca4ad34e2dcd4a031aed3ba186624c8e)':
     dependencies:
       '@rolldown/pluginutils': 1.0.1
-      vite: 7.3.2(ce9fe7acdc55c5e5053f7eecb9b4478c)
+      vite: 8.4.2(2e4c391fa8441f2a059e1e7509779d3f)
       vue: 3.5.40(typescript@5.9.3)
     optional: true
 
@@ -25485,7 +25479,7 @@ snapshots:
       '@vue/shared': 3.5.40
       entities: 7.0.1
       estree-walker: 2.0.2
-      source-map-js: 1.2.1
+      source-map-js: 1.3.0
     optional: true
 
   '@vue/compiler-dom@3.5.40':
@@ -25503,8 +25497,8 @@ snapshots:
       '@vue/shared': 3.5.40
       estree-walker: 2.0.2
       magic-string: 0.30.21
-      postcss: 8.5.22
-      source-map-js: 1.2.1
+      postcss: 8.5.34
+      source-map-js: 1.3.0
     optional: true
 
   '@vue/compiler-ssr@3.5.40':
@@ -26883,9 +26877,9 @@ snapshots:
       domhandler: 5.0.3
       htmlparser2: 10.1.0
       picocolors: 1.1.1
-      postcss: 8.5.22
+      postcss: 8.5.34
       postcss-media-query-parser: 0.2.3
-      postcss-safe-parser: 7.0.1(postcss@8.5.22)
+      postcss-safe-parser: 7.0.1(postcss@8.5.34)
     optional: true
 
   before-after-hook@2.2.3: {}
@@ -28448,12 +28442,12 @@ snapshots:
 
   css-loader@7.1.3(0f566d12cce4dc30eb2bb9871188050e):
     dependencies:
-      icss-utils: 5.1.0(postcss@8.5.22)
-      postcss: 8.5.22
-      postcss-modules-extract-imports: 3.1.0(postcss@8.5.22)
-      postcss-modules-local-by-default: 4.2.0(postcss@8.5.22)
-      postcss-modules-scope: 3.2.1(postcss@8.5.22)
-      postcss-modules-values: 4.0.0(postcss@8.5.22)
+      icss-utils: 5.1.0(postcss@8.5.34)
+      postcss: 8.5.34
+      postcss-modules-extract-imports: 3.1.0(postcss@8.5.34)
+      postcss-modules-local-by-default: 4.2.0(postcss@8.5.34)
+      postcss-modules-scope: 3.2.1(postcss@8.5.34)
+      postcss-modules-values: 4.0.0(postcss@8.5.34)
       postcss-value-parser: 4.2.0
       semver: 7.8.6
     optionalDependencies:
@@ -32473,11 +32467,6 @@ snapshots:
     dependencies:
       postcss: 8.5.16
 
-  icss-utils@5.1.0(postcss@8.5.22):
-    dependencies:
-      postcss: 8.5.22
-    optional: true
-
   icss-utils@5.1.0(postcss@8.5.34):
     dependencies:
       postcss: 8.5.34
@@ -34664,9 +34653,6 @@ snapshots:
 
   nanoid@3.3.15: {}
 
-  nanoid@3.3.16:
-    optional: true
-
   nanoid@3.3.20: {}
 
   napi-postinstall@0.3.4: {}
@@ -35969,11 +35955,6 @@ snapshots:
     dependencies:
       postcss: 8.5.16
 
-  postcss-modules-extract-imports@3.1.0(postcss@8.5.22):
-    dependencies:
-      postcss: 8.5.22
-    optional: true
-
   postcss-modules-extract-imports@3.1.0(postcss@8.5.34):
     dependencies:
       postcss: 8.5.34
@@ -35984,14 +35965,6 @@ snapshots:
       postcss: 8.5.16
       postcss-selector-parser: 7.1.6
       postcss-value-parser: 4.2.0
-
-  postcss-modules-local-by-default@4.2.0(postcss@8.5.22):
-    dependencies:
-      icss-utils: 5.1.0(postcss@8.5.22)
-      postcss: 8.5.22
-      postcss-selector-parser: 7.1.6
-      postcss-value-parser: 4.2.0
-    optional: true
 
   postcss-modules-local-by-default@4.2.0(postcss@8.5.34):
     dependencies:
@@ -36005,12 +35978,6 @@ snapshots:
       postcss: 8.5.16
       postcss-selector-parser: 7.1.6
 
-  postcss-modules-scope@3.2.1(postcss@8.5.22):
-    dependencies:
-      postcss: 8.5.22
-      postcss-selector-parser: 7.1.6
-    optional: true
-
   postcss-modules-scope@3.2.1(postcss@8.5.34):
     dependencies:
       postcss: 8.5.34
@@ -36020,12 +35987,6 @@ snapshots:
     dependencies:
       icss-utils: 5.1.0(postcss@8.5.16)
       postcss: 8.5.16
-
-  postcss-modules-values@4.0.0(postcss@8.5.22):
-    dependencies:
-      icss-utils: 5.1.0(postcss@8.5.22)
-      postcss: 8.5.22
-    optional: true
 
   postcss-modules-values@4.0.0(postcss@8.5.34):
     dependencies:
@@ -36192,9 +36153,9 @@ snapshots:
       postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
-  postcss-safe-parser@7.0.1(postcss@8.5.22):
+  postcss-safe-parser@7.0.1(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.22
+      postcss: 8.5.34
     optional: true
 
   postcss-scss@4.0.9(postcss@8.5.16):
@@ -36255,9 +36216,9 @@ snapshots:
 
   postcss@8.5.12:
     dependencies:
-      nanoid: 3.3.16
+      nanoid: 3.3.20
       picocolors: 1.1.1
-      source-map-js: 1.2.1
+      source-map-js: 1.3.0
     optional: true
 
   postcss@8.5.16:
@@ -36265,13 +36226,6 @@ snapshots:
       nanoid: 3.3.15
       picocolors: 1.1.1
       source-map-js: 1.2.1
-
-  postcss@8.5.22:
-    dependencies:
-      nanoid: 3.3.16
-      picocolors: 1.1.1
-      source-map-js: 1.2.1
-    optional: true
 
   postcss@8.5.34:
     dependencies:
@@ -37138,7 +37092,7 @@ snapshots:
       adjust-sourcemap-loader: 4.0.0
       convert-source-map: 1.9.0
       loader-utils: 2.0.4
-      postcss: 8.5.22
+      postcss: 8.5.34
       source-map: 0.6.1
     optional: true
 
@@ -37616,7 +37570,7 @@ snapshots:
     dependencies:
       chokidar: 4.0.3
       immutable: 5.1.9
-      source-map-js: 1.2.1
+      source-map-js: 1.3.0
     optionalDependencies:
       '@parcel/watcher': 2.6.0
     optional: true
@@ -38201,7 +38155,7 @@ snapshots:
   source-map-loader@5.0.0(0f566d12cce4dc30eb2bb9871188050e):
     dependencies:
       iconv-lite: 0.6.3
-      source-map-js: 1.2.1
+      source-map-js: 1.3.0
       webpack: 5.105.2(0e56f96bc9818baef4ae9ae17e8146b5)
     optional: true
 
@@ -38979,8 +38933,8 @@ snapshots:
 
   tinyglobby@0.2.17:
     dependencies:
-      fdir: 6.5.0(picomatch@4.0.4)
-      picomatch: 4.0.4
+      fdir: 6.5.0(picomatch@4.0.7)
+      picomatch: 4.0.7
 
   titleize@3.0.0: {}
 
@@ -39656,7 +39610,7 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.3
 
-  vite-plugin-solid@2.11.13(3403acae90720548af08b0b256a37672):
+  vite-plugin-solid@2.11.13(630af5fae30fd406280227254ddbe5e2):
     dependencies:
       '@babel/core': 7.29.7
       '@types/babel__core': 7.20.5
@@ -39664,8 +39618,8 @@ snapshots:
       merge-anything: 5.1.7
       solid-js: 1.9.14
       solid-refresh: 0.6.3(solid-js@1.9.14)
-      vite: 7.3.2(ce9fe7acdc55c5e5053f7eecb9b4478c)
-      vitefu: 1.1.3(8a4716f93a932178448fccf731a3e848)
+      vite: 8.4.2(2e4c391fa8441f2a059e1e7509779d3f)
+      vitefu: 1.1.3(8fdb78780a5126fa102e8dbb5d4c82ef)
     transitivePeerDependencies:
       - supports-color
     optional: true
@@ -39698,32 +39652,12 @@ snapshots:
       terser: 5.51.2
       yaml: 2.8.3
 
-  vite@7.3.2(ce9fe7acdc55c5e5053f7eecb9b4478c):
-    dependencies:
-      esbuild: 0.27.7
-      fdir: 6.5.0(picomatch@4.0.4)
-      picomatch: 4.0.4
-      postcss: 8.5.16
-      rollup: 4.60.1
-      tinyglobby: 0.2.17
-    optionalDependencies:
-      '@types/node': 26.2.0
-      fsevents: 2.3.3
-      jiti: 2.6.1
-      less: 4.6.4
-      lightningcss: 1.33.0
-      sass: 1.104.0
-      sass-embedded: 1.104.0
-      stylus: 0.62.0
-      terser: 5.51.2
-      yaml: 2.8.3
-
   vite@7.3.6(8e0860c7a41c3786194127a4a3177592):
     dependencies:
       esbuild: 0.28.1
       fdir: 6.5.0(picomatch@4.0.7)
       picomatch: 4.0.7
-      postcss: 8.5.22
+      postcss: 8.5.34
       rollup: 4.60.1
       tinyglobby: 0.2.17
     optionalDependencies:
@@ -39744,7 +39678,7 @@ snapshots:
       esbuild: 0.28.1
       fdir: 6.5.0(picomatch@4.0.7)
       picomatch: 4.0.7
-      postcss: 8.5.22
+      postcss: 8.5.34
       rollup: 4.60.1
       tinyglobby: 0.2.17
     optionalDependencies:
@@ -39800,9 +39734,9 @@ snapshots:
       terser: 5.51.2
       yaml: 2.8.3
 
-  vitefu@1.1.3(8a4716f93a932178448fccf731a3e848):
+  vitefu@1.1.3(8fdb78780a5126fa102e8dbb5d4c82ef):
     optionalDependencies:
-      vite: 7.3.2(ce9fe7acdc55c5e5053f7eecb9b4478c)
+      vite: 8.4.2(2e4c391fa8441f2a059e1e7509779d3f)
     optional: true
 
   vm2@3.10.5:
