@@ -67,7 +67,7 @@
     "@nativescript/core": "^9.0.20",
     "@nativescript/types": "^9.0.0",
     "@nativescript/vite": "^8.0.24",
-    "@types/node": "^26.2.0",
+    "@types/node": "^26.6.12",
     "@types/qunit": "2.19.13",
     "@warp-drive-mirror/legacy": "^5.8.1",
     "babel-import-util": "^3.0.0",
