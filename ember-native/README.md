@@ -182,6 +182,50 @@ release build that imports the module path at all, even unconditionally at
 the top of an otherwise-unrelated file.
 
 
+Two-way binding, via `bind`
+------------------------------------------------------------------------------
+
+`bind` is a modifier that keeps a view's value and a tracked field in sync
+both ways, like Vue's `v-model`. You don't need a `value=` plus an
+`{{on 'textChange' ...}}` handler for every input:
+
+```gts
+import { bind } from 'ember-native';
+
+<template>
+  <text-field {{bind this 'name'}} />
+  <switch {{bind this.settings 'notifications'}} />
+  <slider {{bind this 'volume'}} />
+  <date-picker {{bind this 'when'}} />
+</template>
+```
+
+The view is set from the field, and the field is set from the view's
+`<property>Change` event (`textChange`, `checkedChange`, ...). The tag picks
+the property:
+
+| Tag                                        | Property        |
+| ------------------------------------------ | --------------- |
+| `text-field`, `text-view`, `search-bar`    | `text`          |
+| `switch`                                   | `checked`       |
+| `slider`                                   | `value`         |
+| `date-picker`                              | `date`          |
+| `time-picker`                              | `time`          |
+| `list-picker`, `segmented-bar`, `tab-view` | `selectedIndex` |
+
+`property=` picks a different property. Any other tag requires it, and
+`bind` throws if it's missing:
+
+```gts
+<my-plugin-view {{bind this 'page' property='selectedIndex'}} />
+```
+
+The field has to be `@tracked` (or live on a tracked object). If the view
+already holds the field's value, `bind` doesn't write it again. That way a
+re-render after the user types doesn't reset a `TextField`'s `text` and move
+the cursor. `Date`s are compared by time.
+
+
 Testing page-rooted components
 ------------------------------------------------------------------------------
 

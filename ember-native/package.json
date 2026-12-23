@@ -169,6 +169,7 @@
       "./components/ember-native/PageStackView.js": "./dist/_app_/components/ember-native/PageStackView.js",
       "./components/ember-native/RadListView.js": "./dist/_app_/components/ember-native/RadListView.js",
       "./instance-initializers/ember-native/history.js": "./dist/_app_/instance-initializers/ember-native/history.js",
+      "./modifiers/ember-native/bind.js": "./dist/_app_/modifiers/ember-native/bind.js",
       "./modifiers/ember-native/native-slot.js": "./dist/_app_/modifiers/ember-native/native-slot.js",
       "./modifiers/ember-native/page-transition.js": "./dist/_app_/modifiers/ember-native/page-transition.js",
       "./services/ember-native/history.js": "./dist/_app_/services/ember-native/history.js",
