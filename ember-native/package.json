@@ -44,7 +44,13 @@
     "@nativescript/core": "*",
     "ember-modifier": "*",
     "ember-source": "*",
-    "loader.js": "*"
+    "loader.js": "*",
+    "nativescript-ui-listview": "*"
+  },
+  "peerDependenciesMeta": {
+    "nativescript-ui-listview": {
+      "optional": true
+    }
   },
   "dependencies": {
     "@babel/core": "^7.22.5",
