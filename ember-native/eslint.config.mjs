@@ -140,7 +140,7 @@ export default ts.config(
    * ESM node files
    */
   {
-    files: ['**/*.mjs', 'utils/json-to-ast-esm-shim.js', 'utils/qunit-esm-shim.js'],
+    files: ['**/*.mjs', 'utils/json-to-ast-esm-shim.js', 'utils/qunit-esm-shim.js', 'utils/cjs-interop.js'],
     plugins: {
       n,
     },

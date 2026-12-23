@@ -18,6 +18,9 @@
 // calling it here gives us the real CJS `module.exports` value, which we can
 // then re-export as a normal static `default`. Aliased from `json-to-ast` in
 // vite.config.js so every bare import resolves here instead.
-import { __require } from 'json-to-ast/build.js';
+// Vite 8's Rolldown has no lazy `__require` mode (it exposes the real
+// `module.exports` as `default`); see cjs-interop.js for handling both.
+import * as jsonToAstModule from 'json-to-ast/build.js';
+import resolveCjsInterop from './cjs-interop.js';
 
-export default __require();
+export default resolveCjsInterop(jsonToAstModule);

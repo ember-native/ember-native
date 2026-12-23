@@ -32,9 +32,12 @@
 //    repo's own `*-test.gts` files reference directly, the standard
 //    Ember-CLI convention) when it detects that browser-like environment;
 //    this assigns `globalThis.QUnit` unconditionally instead.
-import { __require } from 'qunit/qunit/qunit.js';
+// Vite 8's Rolldown has no lazy `__require` mode (it exposes qunit's real
+// `module.exports` as `default`); see cjs-interop.js for handling both.
+import * as qunitModule from 'qunit/qunit/qunit.js';
+import resolveCjsInterop from './cjs-interop.js';
 
-const QUnit = __require();
+const QUnit = resolveCjsInterop(qunitModule);
 if (!QUnit.urlParams) {
   QUnit.urlParams = {};
 }
