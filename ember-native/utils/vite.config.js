@@ -216,6 +216,16 @@ module.exports = function configureEmberNativeVite(options = {}) {
  * child reports the SVG namespace) makes both feature tests see the same
  * "no fix needed" result a real DOM would, so neither subclass - and
  * therefore neither bug - is ever reached.
+ *
+ * `Element` needs a placeholder too, for Vite 8 (Rolldown): `@ember/test-helpers`'s
+ * `dist/dom/tab.js` computes `'inert' in Element.prototype` at its own module
+ * top level. Rollup treated `Element` as a known side-effect-free browser
+ * global and dropped that unused code entirely; Rolldown keeps it as a bare
+ * `"inert" in Element.prototype;` statement in `vendor.mjs`, which throws a
+ * `ReferenceError` before `setup()` has installed the real `Element` - again
+ * only visible as `Module evaluation promise rejected: vendor.mjs`. A plain
+ * function's `prototype` is enough (`tab.js` then just caches "no `inert`
+ * support"); `setup()` overwrites it with the real `ElementNode` later.
  */
 function earlyGlobalsBanner() {
   const banner = [
@@ -260,6 +270,9 @@ function earlyGlobalsBanner() {
     '      return { nodeType: 8, data: data };',
     '    },',
     '  };',
+    '}',
+    "if (typeof globalThis.Element === 'undefined') {",
+    '  globalThis.Element = function Element() {};',
     '}',
     "if (typeof globalThis.MouseEvent === 'undefined') {",
     '  globalThis.MouseEvent = function MouseEvent(type, eventOpts) {',

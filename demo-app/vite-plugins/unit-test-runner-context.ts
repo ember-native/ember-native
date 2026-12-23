@@ -7,6 +7,13 @@ const require = createRequire(import.meta.url);
 
 export const UNIT_TEST_RUNNER_CONTEXT_VIRTUAL_ID = 'virtual:ns-unit-test-runner-context';
 
+// `@nativescript/vite`'s generated entry imports its bundle entry points
+// with single quotes up to v2 and double quotes (via `JSON.stringify`) from
+// v8 on - match either, so the registration import is never silently skipped
+// (which surfaces only on-device, as "Failed to load component from module:
+// bundle-app-root").
+const BUNDLE_ENTRY_POINTS_IMPORT = /import\s+(['"])@nativescript\/core\/bundle-entry-points\1;?/;
+
 /**
  * The unit test runner package (`@nativescript/unit-test-runner`) ships its
  * own XML/CSS/JS view files (`bundle-app-root`, `main-view-model`,
@@ -47,12 +54,14 @@ export function unitTestRunnerContextPlugin(): Plugin {
       if (!id.endsWith('virtual:entry-with-polyfills')) {
         return null;
       }
-      const marker = "import '@nativescript/core/bundle-entry-points';";
-      if (!code.includes(marker)) {
+      if (!BUNDLE_ENTRY_POINTS_IMPORT.test(code)) {
         return null;
       }
       return {
-        code: code.replace(marker, `${marker}\nimport ${JSON.stringify(UNIT_TEST_RUNNER_CONTEXT_VIRTUAL_ID)};`),
+        code: code.replace(
+          BUNDLE_ENTRY_POINTS_IMPORT,
+          (marker) => `${marker}\nimport ${JSON.stringify(UNIT_TEST_RUNNER_CONTEXT_VIRTUAL_ID)};`,
+        ),
         map: null,
       };
     },
